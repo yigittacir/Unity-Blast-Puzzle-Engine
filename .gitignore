@@ -1,0 +1,7 @@
+/[Ll]ibrary/
+/[Tt]emp/
+/[Obj]obj/
+/[Bb]uild/
+/[Logs]logs/
+*.csproj
+*.sln
